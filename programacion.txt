@@ -7,7 +7,7 @@
 # ===========================================================
 
 [SEMANA]
-00:00 hs - Capitan Planeta
+00:00 hs - Cuentos de la Cripta Animado
 00:30 hs - Guerreras Magicas
 01:00 hs - Donkey Kong Country
 01:30 hs - Power Rangers
