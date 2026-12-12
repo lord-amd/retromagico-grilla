@@ -74,5 +74,31 @@
 21:10 Hs - IT (Capitulo 2)
 
 [NAVIDAD]
+12:00 Hs - Mi Pobre Angelito
+13:30 Hs - Mi Pobre Angelito 2
+15:30 Hs - El Regalo Prometido
+17:00 Hs - El Grinch
+19:00 Hs - El Expreso Polar
+20:30 Hs - El Extraño Mundo de Jack
+22:00 Hs - Los Fantasmas Contraatacan
+23:30 Hs - Gremlins
+01:00 Hs - Gremlins 2
+02:30 Hs - Duro de Matar
+04:30 Hs - Duro de Matar 2
+06:30 Hs - Un Cuento de Navidad
+08:30 Hs - Los Fantasmas de Scrooge
+10:30 Hs - La Magica Navidad de Disney
+12:00 Hs - Grilla Normal de Lunes a viernes
 
 [ANIONUEVO]
+12:00 Hs - Harry Potter y La Piedra Filosofal
+14:35 Hs - Harry Potter y La Cámara Secreta
+17:30 Hs - Harry Potter y El Prisionero de Azkaban
+19:50 Hs - Harry Potter y El Cáliz de Fuego
+22:30 Hs - Harry Potter y La Orden del Fénix
+00:50 Hs - Harry Potter y El Misterio del Príncipe Mestizo
+03:20 Hs - Harry Potter y Las Reliquias de La Muerte I
+05:55 Hs - Harry Potter y Las Reliquias de La Muerte II
+08:05 Hs - Animales Fantásticos y Donde Encontrarlos
+10:15 Hs - Animales Fantásticos: Los Crímenes de Grindelwald
+12:00 Hs - Grilla Normal de Lunes a viernes
